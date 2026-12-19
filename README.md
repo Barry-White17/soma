@@ -2,7 +2,7 @@
 
 A full-stack build with picture uploads, posts, likes, follow/unfollow, comments all in one build
 
-Live Url: ```text
+Live Url: ```
 https://soma-eta-lovat.vercel.app```
 
 **FEATURES:**
