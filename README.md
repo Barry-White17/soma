@@ -1,10 +1,10 @@
-Social Media App for Picture Shares
+**Social Media App for Picture Shares**
 
 A full-stack build with picture uploads, posts, likes, follow/unfollow, comments all in one build
 
 Live Url: https://soma-eta-lovat.vercel.app
 
-FEATURES:
+**FEATURES:**
 
 * Posts
 * Likes
@@ -13,22 +13,36 @@ FEATURES:
 * Frontend and backend architecture
 * Development and production build support
 
-TECH STACK:
+**TECH STACK:**
 
 * FRONTEND: Node.js, npm, React
 * BACKEND: Node.js, npm, Express
 * DATABASE: MongoDB
 
-GETTING STARTED
+**GETTING STARTED**
 
-PRE-Requisites
+**PROJECT STRUCTURE**
+
+```text
+project-root/
+├── frontend/
+│   ├── ...
+│   └── package.json
+│
+├── backend/
+│   ├── ...
+│   └── package.json
+│
+└── README.md
+**PRE-Requisites**
+```
 
 * Node.js
 * npm
 * MongoDB
 * Text Editor of Choice (VS-Code)
 
-Frontend Setup
+**Frontend Setup**
 
 1 Navigate to Frontend Directory
 
@@ -47,7 +61,7 @@ Frontend Setup
  $ npm run start
 
 
-BACKEND SETUP
+**BACKEND SETUP**
 
 1 Navigate to frontend directory
 
@@ -65,4 +79,4 @@ BACKEND SETUP
 
  $ npm run dev
 
-HAPPY HACKING
+**HAPPY HACKING**
