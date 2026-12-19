@@ -44,12 +44,11 @@ project-root/
 
 **Frontend Setup**
 
-1 Navigate to Frontend Directory
+### 1 Navigate to Frontend Directory
 
- ```bash
- $ cd frontend```
+ ```$ cd frontend```
 
-2 Install dependencies
+#2 Install dependencies
 
  ```bash
  $ npm install```
