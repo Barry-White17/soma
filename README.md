@@ -2,8 +2,7 @@
 
 A full-stack build with picture uploads, posts, likes, follow/unfollow, comments all in one build
 
-Live Url: ```
-https://soma-eta-lovat.vercel.app```
+Live Url: https://soma-eta-lovat.vercel.app
 
 **FEATURES:**
 
@@ -47,7 +46,7 @@ project-root/
 
 1 Navigate to Frontend Directory
 
- $ cd frontend
+ ```$ cd frontend```
 
 2 Install dependencies
 
