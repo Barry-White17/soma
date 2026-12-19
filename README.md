@@ -34,8 +34,9 @@ project-root/
 │   └── package.json
 │
 └── README.md
-**PRE-Requisites**
 ```
+
+### PREREQUISITES
 
 * Node.js
 * npm
