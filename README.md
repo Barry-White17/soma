@@ -50,33 +50,33 @@ project-root/
 
 2 Install dependencies
 
- $ npm install
+ ```$ npm install```
 
 3 Build for production
 
- $ npm run build
+ ```$ npm run build```
 
 4 Start the development server
 
- $ npm run start
+ ```$ npm run start```
 
 
 **BACKEND SETUP**
 
 1 Navigate to frontend directory
 
- $ cd backend
+ ```$ cd backend```
 
 2 Install dependencies
 
- $ npm install
+ ```$ npm install```
 
 3 Start node server
 
- $ npm run start
+ ```$ npm run start```
 
 4 Start node server with HMR
 
- $ npm run dev
+ ```$ npm run dev```
 
 **HAPPY HACKING**
