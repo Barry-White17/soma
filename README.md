@@ -43,41 +43,38 @@ project-root/
 * MongoDB
 * Text Editor of Choice (VS-Code)
 
-**Frontend Setup**
+## Frontend Setup
 
-### 1 Navigate to Frontend Directory
+### 1. Navigate to the frontend directory
 
- ```$ cd frontend```
+```bash
+cd frontend
+```
 
-#2 Install dependencies
+### 2. Install dependencies
 
- ```$ npm install```
+```bash
+npm install
+```
 
-3 Build for production
+### 3. Build for production
 
- ```$ npm run build```
+```bash
+npm run build
+```
 
-4 Start the development server
+### 4. Start the development server
 
- ```$ npm run start```
+```bash
+npm run start
+```
 
+### 5. Run frontend tests
 
-**BACKEND SETUP**
+```bash
+npm run test
+```
 
-1 Navigate to frontend directory
+---
 
- ```$ cd backend```
-
-2 Install dependencies
-
- ```$ npm install```
-
-3 Start node server
-
- ```$ npm run start```
-
-4 Start node server with HMR
-
- ```$ npm run dev```
-
-**HAPPY HACKING**
+**Happy Hacking!**
